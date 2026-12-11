@@ -39,7 +39,7 @@
         "@types/node": "18.19.44",
         "codemaker": "1.102.0",
         "fs-extra": "8.1.0",
-        "glob": "10.4.5"
+        "glob": "14.0.6"
     },
     "devDependencies": {
         "@types/deepmerge": "2.2.0",
